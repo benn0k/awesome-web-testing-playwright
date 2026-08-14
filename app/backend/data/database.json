@@ -1,6 +1,36 @@
 {
-  "boards": [],
+  "boards": [
+    {
+      "name": "Chores",
+      "user": 0,
+      "starred": false,
+      "created": "2026-08-14",
+      "id": 1
+    }
+  ],
   "cards": [],
-  "lists": [],
+  "lists": [
+    {
+      "boardId": 1,
+      "name": "Empty Dishwasher",
+      "order": 0,
+      "created": "2026-08-14",
+      "id": 1
+    },
+    {
+      "boardId": 1,
+      "name": "Mow Lawn",
+      "order": 1,
+      "created": "2026-08-14",
+      "id": 2
+    },
+    {
+      "boardId": 1,
+      "name": "Empty Trash",
+      "order": 2,
+      "created": "2026-08-14",
+      "id": 3
+    }
+  ],
   "users": []
 }

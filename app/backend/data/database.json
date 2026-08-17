@@ -4,32 +4,52 @@
       "name": "Chores",
       "user": 0,
       "starred": false,
-      "created": "2026-08-14",
+      "created": "2026-08-17",
       "id": 1
     }
   ],
-  "cards": [],
-  "lists": [
+  "cards": [
     {
-      "boardId": 1,
-      "name": "Empty Dishwasher",
       "order": 0,
-      "created": "2026-08-14",
+      "boardId": 1,
+      "listId": 1,
+      "name": "Put away laundry",
+      "created": "2026-08-17",
+      "deadline": "2026-08-20",
+      "description": "",
+      "completed": false,
       "id": 1
     },
     {
-      "boardId": 1,
-      "name": "Mow Lawn",
       "order": 1,
-      "created": "2026-08-14",
+      "boardId": 1,
+      "listId": 1,
+      "name": "Mow lawn",
+      "created": "2026-08-17",
+      "deadline": "2026-08-20",
+      "description": "",
+      "completed": false,
       "id": 2
     },
     {
-      "boardId": 1,
-      "name": "Empty Trash",
       "order": 2,
-      "created": "2026-08-14",
+      "boardId": 1,
+      "listId": 1,
+      "name": "Empty dishwasher",
+      "created": "2026-08-17",
+      "deadline": "2026-08-20",
+      "description": "",
+      "completed": false,
       "id": 3
+    }
+  ],
+  "lists": [
+    {
+      "boardId": 1,
+      "name": "TODO",
+      "order": 0,
+      "created": "2026-08-17",
+      "id": 1
     }
   ],
   "users": []
